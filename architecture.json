@@ -1,0 +1,72 @@
+{
+  "book_id": "romantic-german-urban-realism-individual-collective",
+  "title": "The Particulate Hanging Rain",
+  "tagline": "In a suspended Berlin, one man seeks connection within a collective, navigating the tension between personal rebellion and the city's relentless, communal hum.",
+  "target_words": 68615,
+  "actual_words": 68615,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Urban Alienation and Connection",
+    "The Weight of Collective Memory",
+    "Personal Rebellion vs. Communal Need",
+    "The Search for Authenticity in a Grid"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Particulate Hanging Rain",
+      "words": 6237
+    },
+    {
+      "ch": 2,
+      "title": "A Ghost City, A Rust-Speckled Van",
+      "words": 6237
+    },
+    {
+      "ch": 3,
+      "title": "The Dandelion on a Porcelain Sky",
+      "words": 6237
+    },
+    {
+      "ch": 4,
+      "title": "A Language of the Hand",
+      "words": 6237
+    },
+    {
+      "ch": 5,
+      "title": "The Tar That Cured",
+      "words": 6237
+    },
+    {
+      "ch": 6,
+      "title": "Silence as a Physical Substance",
+      "words": 6237
+    },
+    {
+      "ch": 7,
+      "title": "A Square Metre of Concrete",
+      "words": 6237
+    },
+    {
+      "ch": 8,
+      "title": "The Coal in the Gut",
+      "words": 6237
+    },
+    {
+      "ch": 9,
+      "title": "A Sub-Auditory Hum of Whispers",
+      "words": 6237
+    },
+    {
+      "ch": 10,
+      "title": "A Retreat Through Capillaries",
+      "words": 6237
+    },
+    {
+      "ch": 11,
+      "title": "A Different Frequency of Peace",
+      "words": 6237
+    }
+  ]
+}
